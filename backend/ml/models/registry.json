@@ -1,0 +1,138 @@
+{
+  "models": {
+    "classifier": [
+      {
+        "timestamp": "2026-04-25T10:32:21.923038",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "accuracy": 1.0
+        },
+        "parameters": {
+          "samples": 121
+        }
+      },
+      {
+        "timestamp": "2026-04-25T08:19:58.443059",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "accuracy": 1.0
+        },
+        "parameters": {
+          "samples": 121
+        }
+      },
+      {
+        "timestamp": "2026-04-25T08:50:07.984568",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "accuracy": 1.0
+        },
+        "parameters": {
+          "samples": 121
+        }
+      },
+      {
+        "timestamp": "2026-04-25T09:00:10.043350",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "accuracy": 1.0
+        },
+        "parameters": {
+          "samples": 121
+        }
+      }
+    ],
+    "anomaly": [
+      {
+        "timestamp": "2026-04-25T10:32:22.242244",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "status": "completed"
+        },
+        "parameters": {
+          "samples": 200
+        }
+      },
+      {
+        "timestamp": "2026-04-25T08:19:58.808908",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "status": "completed"
+        },
+        "parameters": {
+          "samples": 200
+        }
+      },
+      {
+        "timestamp": "2026-04-25T08:50:08.254441",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "status": "completed"
+        },
+        "parameters": {
+          "samples": 200
+        }
+      },
+      {
+        "timestamp": "2026-04-25T09:00:10.337238",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "status": "completed"
+        },
+        "parameters": {
+          "samples": 200
+        }
+      }
+    ],
+    "forecaster": [
+      {
+        "timestamp": "2026-04-25T10:32:22.273662",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "mae": 127.80046759049793,
+          "rmse": 150.30609329980155,
+          "mape": 4.646063933002959
+        },
+        "parameters": {
+          "model_type": "linear"
+        }
+      },
+      {
+        "timestamp": "2026-04-25T08:19:58.831600",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "mae": 868.4279680126224,
+          "rmse": 2079.7164375027037,
+          "mape": 30.214946932883656
+        },
+        "parameters": {
+          "model_type": "linear"
+        }
+      },
+      {
+        "timestamp": "2026-04-25T08:50:08.274584",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "mae": 102.40588294497616,
+          "rmse": 120.41438551676806,
+          "mape": 3.5463854762234543
+        },
+        "parameters": {
+          "model_type": "linear"
+        }
+      },
+      {
+        "timestamp": "2026-04-25T09:00:10.357554",
+        "version": "1.0.0-baseline",
+        "metrics": {
+          "mae": 121.87900609489611,
+          "rmse": 141.76016055793787,
+          "mape": 4.26573473805763
+        },
+        "parameters": {
+          "model_type": "linear"
+        }
+      }
+    ]
+  }
+}
